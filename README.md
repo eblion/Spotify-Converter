@@ -1,6 +1,6 @@
 # Spotify Playlist to MP3 Converter  
 
-Python script that downloads songs from a Spotify playlist as MP3s by searching YouTube, extracting audio, and embedding album art into a folder for personal use.  
+This is a Python script that downloads songs from a Spotify playlist as MP3s by searching YouTube, extracting audio, and embedding album art into a folder for personal use.  
 
 ---
 
@@ -55,7 +55,7 @@ Copy the URL in the code
 ---
 
 ### Usage
-- Run the script in terminal:
+- Run the script in the terminal:
 ```
 python converter.py
 ```
@@ -68,3 +68,5 @@ python converter.py
 
 
 Have Fun! Use Responsibly!
+
+**Disclaimer:** This project was made for educational purposes only, and I am not liable for any misuse of this code, including violations of Spotify’s Terms of Service or privacy policy.  
